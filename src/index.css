@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Pretendard", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-navy: #002147;
+  --color-navy-light: #003366;
+  --color-red: #B22234;
+  --color-red-light: #C43446;
+  
+  --color-gray-100: #F8F9FA;
+  --color-gray-300: #DEE2E6;
+  --color-gray-700: #495057;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased bg-white text-navy;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
